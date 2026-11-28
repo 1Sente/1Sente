@@ -1,7 +1,7 @@
 <p>
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-cover.webp" />
-    <img src="./assets/banner.svg" width="100%" alt="Sente · Full-stack and DevOps. A terminal prompt beside a rack server lit in violet." />
+    <img src="./assets/banner.svg" width="100%" alt="Sente · Full-stack and DevOps. A violet terminal prompt and a TypeScript snippet about web applications, APIs, and infrastructure." />
   </picture>
 </p>
 
@@ -15,12 +15,22 @@ I’m Sente, a junior engineer working across full-stack development and infrast
 
 ## Tech stack
 
-| Area | Tools |
-| :--- | :--- |
-| Frontend | JavaScript, TypeScript, React, Next.js, HTML, CSS, Tailwind CSS, Vite |
-| APIs & data | Node.js, NestJS, REST APIs, JWT, Prisma, MySQL, SQLite |
-| Delivery | Git, Bash, Linux, Docker |
-| Homelab | HPE ProLiant, Proxmox VE, KVM, RAID, DNS |
+<p>
+  <picture>
+    <source media="(max-width: 767px)" srcset="./assets/stack-mobile.svg" />
+    <img src="./assets/stack.svg" width="100%" alt="Illustrated technology stack with four groups: Frontend, APIs and data, Delivery, and Homelab." />
+  </picture>
+</p>
+
+<details>
+<summary>View stack as text</summary>
+
+- **Frontend** · JavaScript, TypeScript, React, Next.js, HTML, CSS, Tailwind CSS, Vite
+- **APIs & data** · Node.js, NestJS, REST APIs, JWT, Prisma, MySQL, SQLite
+- **Delivery** · Git, Bash, Linux, Docker
+- **Homelab** · HPE ProLiant, Proxmox VE, KVM, RAID, DNS
+
+</details>
 
 ## Homelab
 
