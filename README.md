@@ -1,51 +1,40 @@
-<div align="center">
+<img src="./assets/profile-cover.webp" width="100%" alt="Sente · Full-stack and DevOps. A rack server illuminated in violet." />
 
-<img src="./assets/banner.svg" width="100%" alt="Sente — Fullstack Developer / DevOps"/>
-
-<img src="./assets/terminal.svg" width="100%" alt="Animated engineering terminal"/>
-
-[![Telegram](https://img.shields.io/badge/Telegram-@Sente0-7c3aed?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Sente0)
-![Open to work](https://img.shields.io/badge/Open_to_work-Remote-238636?style=for-the-badge)
-
-</div>
+**Open to remote work** · [Telegram @Sente0](https://t.me/Sente0)
 
 ## About
 
-Junior engineer focused on fullstack development and infrastructure. Building web applications, exploring deployment automation and operating a personal homelab.
+I’m a junior engineer working across full-stack development and infrastructure. I build web applications and use my homelab to explore deployment automation.
 
 ## Tech stack
 
-| Domain | Technologies |
-| :--- | :--- |
-| Frontend | <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,html,css,tailwind,vite" alt="JavaScript, TypeScript, React, Next.js, HTML, CSS, Tailwind, Vite"/> |
-| Backend | <img src="https://skillicons.dev/icons?i=nodejs,nestjs,prisma,mysql,sqlite" alt="Node.js, NestJS, Prisma, MySQL, SQLite"/> |
-| Infrastructure | <img src="https://skillicons.dev/icons?i=linux,docker,git,bash" alt="Linux, Docker, Git, Bash"/> |
-| Engineering | REST API · JWT · Proxmox VE · KVM · HPE · RAID · DNS |
+- **Frontend** · JavaScript, TypeScript, React, Next.js, HTML, CSS, Tailwind CSS, Vite
+- **Backend** · Node.js, NestJS, Prisma, MySQL, SQLite
+- **Infrastructure** · Linux, Docker, Git, Bash
+- **Engineering** · REST APIs, JWT, Proxmox VE, KVM, HPE, RAID, DNS
 
 ## Homelab
 
-<img src="./assets/homelab.svg" width="100%" alt="HPE server, Proxmox VE, Linux VMs and applications"/>
+```text
+~/homelab
+└─ HPE ProLiant DL360 Gen9
+   └─ Proxmox VE / KVM
+      ├─ Linux virtual machines
+      └─ Application environments
+```
 
 ## Engineering focus
 
-- Web applications, APIs, authentication and database design.
-- Virtualization, networking and containerization.
-- Exploring CI/CD, infrastructure automation and reliable deployments.
+- Web applications, APIs, authentication and database design
+- Virtualization, networking and containerization
+- CI/CD, infrastructure automation and reliable deployments
 
 ## GitHub activity
 
-<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=1Sente&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;disable_animations=true&amp;bg_color=100c17&amp;title_color=d7b9ff&amp;text_color=e9e2f2&amp;icon_color=c096ff" alt="GitHub statistics for 1Sente" />
 
-<img src="https://github-readme-stats.vercel.app/api?username=1Sente&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true" alt="Public GitHub statistics"/>
-
-[View contribution activity](https://github.com/1Sente#contributions)
-
-</div>
+[View contribution activity](https://github.com/1Sente#js-contribution-activity-description)
 
 ---
 
-<div align="center">
-
 **Portfolio in preparation** · Selected projects will be published after review.
-
-</div>
