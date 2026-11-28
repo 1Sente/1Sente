@@ -15,7 +15,7 @@ Junior engineer focused on fullstack web development and infrastructure. I enjoy
 
 | Development | Infrastructure |
 | :--- | :--- |
-| <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs" alt="JavaScript, TypeScript, React, Node.js"/> | <img src="https://skillicons.dev/icons?i=linux,docker,git,bash" alt="Linux, Docker, Git, Bash"/> |
+| <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,nestjs" alt="JavaScript, TypeScript, React, Next.js, Node.js, NestJS"/> | <img src="https://skillicons.dev/icons?i=linux,docker,git,bash" alt="Linux, Docker, Git, Bash"/> |
 | <img src="https://skillicons.dev/icons?i=html,css,tailwind,vite" alt="HTML, CSS, Tailwind, Vite"/> | **Proxmox VE · KVM** |
 | **REST API · Prisma · SQL · JWT** | **HPE · RAID · DNS · Networking** |
 
