@@ -7,6 +7,12 @@
 
 </div>
 
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&pause=1200&color=A78BFA&center=true&vCenter=true&width=460&lines=Build+web+applications;Deploy+with+Docker;Explore+infrastructure" alt="Animated engineering focus"/>
+
+</div>
+
 ## About me
 
 Junior engineer focused on fullstack web development and infrastructure. I enjoy building applications, exploring deployment workflows and running services on my own homelab.
