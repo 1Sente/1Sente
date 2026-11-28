@@ -1,33 +1,34 @@
-<img src="./assets/profile-cover.webp" width="100%" alt="Sente · Full-stack and DevOps. A rack server illuminated in violet." />
+![Sente · Full-stack and DevOps. A terminal prompt beside a rack server lit in violet.](./assets/banner.svg)
 
 **Open to remote work** · [Telegram](https://t.me/Sente0)
 
+[Tech stack](#tech-stack) · [Homelab](#homelab) · [GitHub activity](#github-activity)
+
 ## About
 
-I’m a junior engineer working across full-stack development and infrastructure. I build web applications and use my homelab to explore deployment automation.
+I’m Sente, a junior engineer working across full-stack development and infrastructure. I build web applications and use my homelab to explore how they move from a local project to a deployment on Linux.
 
 ## Tech stack
 
-- **Frontend** · JavaScript, TypeScript, React, Next.js, HTML, CSS, Tailwind CSS, Vite
-- **Backend** · Node.js, NestJS, Prisma, MySQL, SQLite
-- **Infrastructure** · Linux, Docker, Git, Bash
-- **Engineering** · REST APIs, JWT, Proxmox VE, KVM, HPE, RAID, DNS
+| Area | Tools |
+| :--- | :--- |
+| Frontend | JavaScript, TypeScript, React, Next.js, HTML, CSS, Tailwind CSS, Vite |
+| APIs & data | Node.js, NestJS, REST APIs, JWT, Prisma, MySQL, SQLite |
+| Delivery | Git, Bash, Linux, Docker |
+| Homelab | HPE ProLiant, Proxmox VE, KVM, RAID, DNS |
 
 ## Homelab
 
-```text
-~/homelab
-└─ HPE ProLiant DL360 Gen9
-   └─ Proxmox VE / KVM
-      ├─ Linux virtual machines
-      └─ Application environments
-```
+![Homelab topology. The HPE ProLiant DL360 Gen9 runs Proxmox VE with KVM, which supports Linux virtual machines and application environments.](./assets/homelab.svg)
+
+My **HPE ProLiant DL360 Gen9** runs **Proxmox VE** with **KVM**. Linux VMs and application environments give me a place to work with virtualization, networking and containers.
 
 ## Engineering focus
 
-- Web applications, APIs, authentication and database design
-- Virtualization, networking and containerization
-- CI/CD, infrastructure automation and reliable deployments
+- **Web applications** · Building React and Next.js interfaces that connect to REST APIs
+- **APIs and data** · Designing databases, accessing them with Prisma and working with JWT authentication
+- **Application environments** · Working with Linux, networking and Docker in the homelab
+- **Delivery** · Exploring CI/CD and infrastructure automation for repeatable deployments
 
 ## GitHub activity
 
