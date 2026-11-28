@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Arseniy Kokorin — Fullstack Developer and DevOps"/>
+<img src="./assets/banner.svg" width="100%" alt="Sente — Fullstack Developer and DevOps"/>
 
 [![Telegram](https://img.shields.io/badge/Telegram-Contact-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Sente0)
 ![Open to work](https://img.shields.io/badge/Open_to_work-Remote-238636?style=for-the-badge)
@@ -16,7 +16,7 @@ Junior engineer focused on fullstack web development and infrastructure. I enjoy
 | Development | Infrastructure |
 | :--- | :--- |
 | <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs" alt="JavaScript, TypeScript, React, Node.js"/> | <img src="https://skillicons.dev/icons?i=linux,docker,git,bash" alt="Linux, Docker, Git, Bash"/> |
-| <img src="https://skillicons.dev/icons?i=html,css,tailwind,vite" alt="HTML, CSS, Tailwind, Vite"/> | **Proxmox VE · KVM · TrueNAS** |
+| <img src="https://skillicons.dev/icons?i=html,css,tailwind,vite" alt="HTML, CSS, Tailwind, Vite"/> | **Proxmox VE · KVM** |
 | **REST API · Prisma · SQL · JWT** | **HPE · RAID · DNS · Networking** |
 
 ## Engineering focus
@@ -31,8 +31,7 @@ Junior engineer focused on fullstack web development and infrastructure. I enjoy
 HPE ProLiant DL360 Gen9
 └── Proxmox VE
     ├── Linux virtual machines
-    ├── Application environments
-    └── TrueNAS / storage
+    └── Application environments
 ```
 
 ---
