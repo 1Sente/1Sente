@@ -1,4 +1,9 @@
-![Sente · Full-stack and DevOps. A terminal prompt beside a rack server lit in violet.](./assets/banner.svg)
+<p>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banner.svg#still" />
+    <img src="./assets/banner.svg" width="100%" alt="Sente · Full-stack and DevOps. A terminal prompt beside a rack server lit in violet." />
+  </picture>
+</p>
 
 **Open to remote work** · [Telegram](https://t.me/Sente0)
 
@@ -19,7 +24,12 @@ I’m Sente, a junior engineer working across full-stack development and infrast
 
 ## Homelab
 
-![Homelab topology. The HPE ProLiant DL360 Gen9 runs Proxmox VE with KVM, which supports Linux virtual machines and application environments.](./assets/homelab.svg)
+<p>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/homelab.svg#still" />
+    <img src="./assets/homelab.svg" width="100%" alt="Homelab topology. The HPE ProLiant DL360 Gen9 runs Proxmox VE with KVM, which supports Linux virtual machines and application environments." />
+  </picture>
+</p>
 
 My **HPE ProLiant DL360 Gen9** runs **Proxmox VE** with **KVM**. Linux VMs and application environments give me a place to work with virtualization, networking and containers.
 
