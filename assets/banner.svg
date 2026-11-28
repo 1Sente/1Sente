@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
-     id="still" width="1440" height="504" viewBox="0 0 1440 504" role="img" aria-labelledby="title description">
+     width="1440" height="504" viewBox="0 0 1440 504" role="img" aria-labelledby="title description">
   <title id="title">Sente · Full-stack and DevOps</title>
   <desc id="description">A terminal prompt beside a rack server lit in violet.</desc>
   <defs>
@@ -24,10 +24,10 @@
       .cursor { opacity: .75; }
 
       @media (prefers-reduced-motion: no-preference) {
-        :root:not(:target) .command-clip { animation: type-command 9s steps(6, end) infinite; }
-        :root:not(:target) .cursor-position { animation: move-cursor 9s steps(6, end) infinite; }
-        :root:not(:target) .cursor { animation: blink 9s linear infinite; }
-        :root:not(:target) .identity { animation: appear 700ms cubic-bezier(.22, 1, .36, 1) both; }
+        .command-clip { animation: type-command 9s steps(6, end) infinite; }
+        .cursor-position { animation: move-cursor 9s steps(6, end) infinite; }
+        .cursor { animation: blink 9s linear infinite; }
+        .identity { animation: appear 700ms cubic-bezier(.22, 1, .36, 1) both; }
       }
 
       @keyframes type-command {

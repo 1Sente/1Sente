@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg"
-     id="still" width="960" height="376" viewBox="0 0 960 376" role="img" aria-labelledby="title description">
+     width="960" height="376" viewBox="0 0 960 376" role="img" aria-labelledby="title description">
   <title id="title">Homelab topology</title>
   <desc id="description">An HPE ProLiant DL360 Gen9 hosts Proxmox VE with KVM, with branches to Linux virtual machines and application environments.</desc>
   <defs>
@@ -24,9 +24,9 @@
       }
 
       @media (prefers-reduced-motion: no-preference) {
-        :root:not(:target) .signal-in { animation: to-hypervisor 8s linear infinite; }
-        :root:not(:target) .signal-out { animation: to-workloads 8s linear infinite; }
-        :root:not(:target) .signal-app { animation-delay: .16s; }
+        .signal-in { animation: to-hypervisor 8s linear infinite; }
+        .signal-out { animation: to-workloads 8s linear infinite; }
+        .signal-app { animation-delay: .16s; }
       }
 
       @keyframes to-hypervisor {

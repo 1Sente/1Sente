@@ -1,13 +1,13 @@
 <p>
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banner.svg#still" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-cover.webp" />
     <img src="./assets/banner.svg" width="100%" alt="Sente · Full-stack and DevOps. A terminal prompt beside a rack server lit in violet." />
   </picture>
 </p>
 
 **Open to remote work** · [Telegram](https://t.me/Sente0)
 
-[Tech stack](#tech-stack) · [Homelab](#homelab) · [GitHub activity](#github-activity)
+[Tech stack](#user-content-tech-stack) · [Homelab](#user-content-homelab) · [GitHub activity](#user-content-github-activity)
 
 ## About
 
@@ -26,7 +26,7 @@ I’m Sente, a junior engineer working across full-stack development and infrast
 
 <p>
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/homelab.svg#still" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/homelab-still.webp" />
     <img src="./assets/homelab.svg" width="100%" alt="Homelab topology. The HPE ProLiant DL360 Gen9 runs Proxmox VE with KVM, which supports Linux virtual machines and application environments." />
   </picture>
 </p>
