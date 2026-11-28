@@ -1,7 +1,7 @@
 <p>
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-cover.webp" />
-    <img src="./assets/banner.svg" width="100%" alt="Sente · Full-stack and DevOps. A violet terminal prompt and a TypeScript snippet about web applications, APIs, and infrastructure." />
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/terminal-cover.webp" />
+    <img src="./assets/terminal-cover.svg" width="100%" alt="Sente · Full-stack and DevOps. A violet terminal prompt and a TypeScript snippet about web applications, APIs, and infrastructure." />
   </picture>
 </p>
 
