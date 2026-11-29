@@ -31,6 +31,8 @@ My notes are in Russian. These three follow a request through different parts of
 
 [Run the three Python examples](./examples/ai-journal/README.md)
 
+**Try a one-minute Python puzzle** · Two agents call the same function. Will the second agent inherit the first agent’s history? [Predict the output and reveal the answer on Telegram](https://t.me/sente_dev/13).
+
 ## Tech stack
 
 <p>
