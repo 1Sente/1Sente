@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 320" width="580" height="320" fill="none" role="img" aria-labelledby="cover-title cover-desc">
+  <title id="cover-title">Sente · Full-stack / DevOps</title>
+  <desc id="cover-desc">An illustrated violet CRT and mechanical keyboard at the Sente homelab workbench.</desc>
+  <defs>
+    <pattern id="glass-lines" width="5" height="5" patternUnits="userSpaceOnUse">
+      <path d="M0 .5h5" stroke="#b6a3cd" stroke-opacity=".1"/>
+    </pattern>
+    <path id="glass" d="M30 20Q116 16 201 20q9 1 10 11 3 36 0 73-1 9-10 10-87 5-172 0-8-1-9-11-3-35 0-72 1-10 10-11Z"/>
+    <path id="key" d="M1 1h12l1 2v8H0V3Z"/>
+    <g id="five-keys">
+      <use href="#key"/>
+      <use href="#key" x="17"/>
+      <use href="#key" x="34"/>
+      <use href="#key" x="51"/>
+      <use href="#key" x="68"/>
+    </g>
+    <g id="ten-keys">
+      <use href="#five-keys"/>
+      <use href="#five-keys" x="85"/>
+    </g>
+    <style>
+      .edge { stroke: #c7a5ef; stroke-width: 1.65; }
+      .seam { stroke: #8f71ad; stroke-width: 1.15; }
+      .etch { stroke: #6a507f; stroke-width: 1; }
+      .light { stroke: #eddaff; stroke-width: 1.6; }
+      @media (prefers-reduced-motion: no-preference) {
+        .cursor { animation: cursor 2.2s steps(1, end) 2; }
+        @keyframes cursor { 0%, 28%, 100% { opacity: 1; } 14% { opacity: .28; } }
+      }
+    </style>
+  
+    <pattern id="measure" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M0 3v-3h3" stroke="#51425e"/>
+    </pattern>
+    <style>
+      .prompt,.role {font-family:ui-monospace,Consolas,"Liberation Mono",monospace;}
+      .wordmark {font-family:Arial,Helvetica,sans-serif;font-weight:700;letter-spacing:-.064em;}
+      @media (prefers-reduced-motion: no-preference) {
+        .screen-output {animation: readout .7s ease-out both;}
+      }
+      @keyframes readout {from {opacity:.12;} to {opacity:1;}}
+    </style>
+  </defs>
+  <rect x="1" y="1" width="578" height="318" rx="16" fill="#141019" stroke="#3d3048" stroke-width="2"/>
+  <rect x="335" y="18" width="231" height="284" fill="url(#measure)"/>
+  <path d="M24 284h64" stroke="#be99e2" stroke-width="3"/>
+  <path d="M88 284H556" stroke="#45374e"/>
+  <text x="24" y="62" class="prompt" font-size="22" fill="#bba8c9">~/1Sente</text>
+  <text x="20" y="170" class="wordmark" font-size="92" fill="#f7f0fa">Sente<tspan fill="#cda2f7">.</tspan></text>
+  <text x="24" y="218" class="role" font-size="25" fill="#dfcfe9">Full-stack<tspan x="24" dy="30">/ DevOps</tspan></text>
+  <g transform="translate(273 48) scale(0.58)">
+
+  <g transform="translate(30 4)" stroke-linecap="round" stroke-linejoin="round">
+    <!-- A few floor-plane hatches accent the contact edges. -->
+    <g stroke="#59466d" stroke-width="1" opacity=".68">
+      <path d="m73 299-21 10 240 72 130-65m-28-14 25 7 45-23"/>
+      <path d="m58 315 139 42m101 18 98-48m-232-94 15-7m-65 96-15 7m-9-11-12 6"/>
+    </g>
+
+    <!-- Signal cable behind the stand and keyboard. -->
+    <path d="M297 248c55 17 140 0 153 23 16 29-15 48-47 39-15-4-25-13-45-10"
+          stroke="#191320" stroke-width="6"/>
+    <path d="M297 247c55 17 140 0 153 23 16 29-15 48-47 39-15-4-25-13-45-10"
+          stroke="#9477ac" stroke-width="1.45"/>
+
+    <!-- Monitor foot and swivel. -->
+    <path class="edge" fill="#292032" d="m160 240 70-35 115 35v14l-70 37-115-36Z"/>
+    <path class="seam" fill="#16111c" d="m160 240 115 35 70-35v14l-70 37-115-36Z"/>
+    <path class="seam" d="m275 275 .2 15"/>
+    <path class="edge" fill="#211927" d="m201 216 44-21 55 17v35l-45 23-54-17Z"/>
+    <path class="seam" d="m202 217 53 17 44-22m-44 22v36"/>
+
+    <!-- Deep molded enclosure, with the rear taper of a CRT. -->
+    <path class="edge" fill="#302339" d="m120 75 98-51q4-2 9 0l193 59q7 2 9 8l7 23-97 61Z"/>
+    <path class="edge" fill="#201824" d="m331 143 98-52 7 23-12 96q-.5 7-7 11l-86 65Z"/>
+    <path class="seam" d="m342 143 79-44m-81 159 74-50 11-84"/>
+    <path class="etch" d="m351 248 55-38m-54 43 54-37"/>
+    <path class="light" d="m132 72 85-44q4-2 8-.5l182 55"/>
+    <g class="etch">
+      <path d="m154 76 66-34 160 49m-233-14 68-35m-35 38 41-22"/>
+      <path d="m226 36 162 49m-168-46 162 49"/>
+    </g>
+    <g transform="matrix(.86 -.49 -.10 .95 357 147)" fill="#0d0b11" stroke="#896d9f" stroke-width=".9">
+      <rect width="6" height="44" rx="2"/><rect x="10" width="6" height="44" rx="2"/>
+      <rect x="20" width="6" height="44" rx="2"/><rect x="30" width="6" height="44" rx="2"/>
+      <rect x="40" width="6" height="44" rx="2"/><rect x="50" width="6" height="44" rx="2"/>
+      <rect x="60" width="6" height="44" rx="2"/>
+    </g>
+
+    <!-- Front bezel and curved screen glass in a common projected plane. -->
+    <g transform="matrix(.92 .29 0 1 118 74)">
+      <path class="edge" fill="#29202f" d="M8 0h216q8 0 8 8v132q0 9-8 9H8q-8 0-8-9V9q0-9 8-9Z"/>
+      <path class="light" d="M3 132V9q0-6 6-6h208"/>
+      <path class="seam" d="M5 138q0 6 7 6h211q5 0 5-7V13"/>
+      <path class="seam" fill="#17121b" d="M21 11q94-4 189 0 9 1 10 12 3 43 0 88-1 8-9 10-95 5-189 0-9-1-10-11-4-43 0-87 1-10 9-12Z"/>
+      <use href="#glass" fill="#100e17" stroke="#b99acb" stroke-width="1.35"/>
+      <use href="#glass" fill="url(#glass-lines)"/>
+      <path d="M24 51q0-14 2-19 1-6 6-6 24-2 45-2" class="etch"/>
+      <path d="M205 92q0 13-5 15-15 2-38 2" class="etch"/>
+      <g transform="translate(59 44)" stroke="#d7b2fe" stroke-width="4.2">
+        <path d="m0 0 12 7-12 7"/>
+        <path class="cursor" d="M21 14h13"/>
+      </g>
+      <g class="screen-output" stroke="#a282b8" stroke-width="2">
+        <path d="M60 78h28m7 0h12m7 0h26m7 0h9" opacity=".8"/>
+        <path d="M60 87h12m7 0h29m6 0h15" opacity=".58"/>
+      </g>
+      <path class="seam" d="M12 129h69m-69 4h57"/>
+      <rect x="168" y="129" width="26" height="7" rx="2" fill="#151119" stroke="#9d82b0" stroke-width="1"/>
+      <path d="M173 132.5h6" stroke="#cb9af8" stroke-width="2"/>
+      <rect x="201" y="127" width="14" height="10" rx="2" fill="#3c3044" stroke="#b49ac6" stroke-width="1"/>
+    </g>
+
+    <!-- Angled keyboard case and the raised, staggered key rows. -->
+    <path class="edge" fill="#2e2337" d="m39 277 60-38q4-2 8-.5l251 76q5 2 7 5l-61 41Z"/>
+    <path class="edge" fill="#19151e" d="m39 277 265 81 61-39v9l-59 40q-2 1-5 0L39 288Z"/>
+    <path class="seam" d="M304 359v8m-259-84 249 76"/>
+    <g transform="matrix(.92 .28 .74 -.47 51 275)" fill="#302637" stroke="#c9a8df" stroke-width="1.1">
+      <path class="etch" fill="#16121c" d="M2 4h265v56H2Z"/>
+      <g transform="translate(7 7)">
+        <use href="#key"/><use href="#key" x="17"/><use href="#key" x="34"/>
+        <path d="M52 1h90l1 2v8H51V3Z"/>
+        <use href="#key" x="146"/><use href="#key" x="163"/><use href="#key" x="180"/>
+        <use href="#key" x="215"/><use href="#key" x="232"/><use href="#key" x="249"/>
+      </g>
+      <g transform="translate(7 21)">
+        <path d="M1 1h20l1 2v8H0V3Z"/><use href="#ten-keys" x="25"/>
+        <path d="M197 1h17l1 2v8h-19V3Z"/><use href="#key" x="232"/>
+      </g>
+      <g transform="translate(7 35)">
+        <path d="M1 1h17l1 2v8H0V3Z"/><use href="#ten-keys" x="22"/>
+        <path d="M194 1h19l1 2v8h-21V3Z"/><use href="#key" x="232"/><use href="#key" x="249"/>
+      </g>
+      <g transform="translate(7 49)">
+        <use href="#ten-keys"/><use href="#key" x="170"/><use href="#key" x="187"/>
+        <use href="#key" x="204"/><use href="#key" x="232"/><use href="#key" x="249"/>
+      </g>
+      <path class="seam" d="M6 66h205m15 0h33"/>
+    </g>
+  </g>
+
+  </g>
+</svg>

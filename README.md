@@ -1,29 +1,37 @@
 <p>
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/terminal-cover.webp" />
-    <img src="./assets/terminal-cover.svg" width="100%" alt="Sente · Full-stack and DevOps. A violet terminal prompt and a TypeScript snippet about web applications, APIs, and infrastructure." />
+    <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/workbench-compact.webp" />
+    <source media="(max-width: 640px)" srcset="./assets/workbench-compact.svg" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/workbench-wide.webp" />
+    <img src="./assets/workbench-wide.svg" width="100%" alt="Sente · Full-stack / DevOps. A violet CRT and keyboard at my homelab workbench." />
   </picture>
 </p>
 
-**Open to remote work** · [Personal blog](https://1sente.176-117-68-56.sslip.io/) · [Telegram @sente0](https://t.me/sente0)
+[**Engineering journal**](https://1sente.176-117-68-56.sslip.io/) · [**Telegram channel @sente_dev**](https://t.me/sente_dev) · [Message me @sente0](https://t.me/sente0)
 
-[Tech stack](#user-content-tech-stack) · [Homelab](#user-content-homelab) · [GitHub activity](#user-content-github-activity)
+I’m Sente, a junior full-stack engineer. I build interfaces with React and Next.js, write APIs with NestJS, and run applications on Linux in my homelab. **Open to remote work.**
 
-## About
+## From the journal
 
-I’m Sente, a junior engineer working across full-stack development and infrastructure. I build web applications and use my homelab to explore how they move from a local project to a deployment on Linux.
+My notes are in Russian. These three follow a request through different parts of the stack.
+
+- [**Как VPN выбирает маршрут пакета**](https://1sente.176-117-68-56.sslip.io/posts/vpn-routes.html) · Switch the destination and follow the packet through the network.
+- [**Next.js: где провести границу между сервером и браузером**](https://1sente.176-117-68-56.sslip.io/posts/next-component-boundary.html) · Split a note page into server-rendered content and a client-side control.
+- [**NestJS: зачем контроллеру отдельный сервис**](https://1sente.176-117-68-56.sslip.io/posts/nestjs-providers.html) · Follow the route from an HTTP controller into the publication rule.
+
+[Browse all notes](https://1sente.176-117-68-56.sslip.io/#notes)
 
 ## Tech stack
 
 <p>
   <picture>
     <source media="(max-width: 767px)" srcset="./assets/stack-mobile.svg" />
-    <img src="./assets/stack.svg" width="100%" alt="Illustrated technology stack with four groups: Frontend, APIs and data, Delivery, and Homelab." />
+    <img src="./assets/stack.svg" width="100%" alt="My technology stack, grouped by frontend, APIs and data, delivery, and homelab." />
   </picture>
 </p>
 
 <details>
-<summary>View stack as text</summary>
+<summary>Read the stack as text</summary>
 
 - **Frontend** · JavaScript, TypeScript, React, Next.js, HTML, CSS, Tailwind CSS, Vite
 - **APIs & data** · Node.js, NestJS, REST APIs, JWT, Prisma, MySQL, SQLite
@@ -32,30 +40,22 @@ I’m Sente, a junior engineer working across full-stack development and infrast
 
 </details>
 
-## Homelab
+## Inside my homelab
+
+My **HPE ProLiant DL360 Gen9** runs **Proxmox VE**. I use KVM virtual machines and Linux containers to explore networking, deploy applications, and practise repeatable releases.
+
+<details>
+<summary>Explore the lab topology</summary>
 
 <p>
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/homelab-still.webp" />
-    <img src="./assets/homelab.svg" width="100%" alt="Homelab topology. The HPE ProLiant DL360 Gen9 runs Proxmox VE with KVM, which supports Linux virtual machines and application environments." />
+    <img src="./assets/homelab.svg" width="100%" alt="Homelab topology from the HPE ProLiant DL360 Gen9 through Proxmox VE and KVM to Linux virtual machines and application environments." />
   </picture>
 </p>
 
-My **HPE ProLiant DL360 Gen9** runs **Proxmox VE** with **KVM**. Linux VMs and application environments give me a place to work with virtualization, networking and containers.
+</details>
 
-## Engineering focus
+## Around GitHub
 
-- **Web applications** · Building React and Next.js interfaces that connect to REST APIs
-- **APIs and data** · Designing databases, accessing them with Prisma and working with JWT authentication
-- **Application environments** · Working with Linux, networking and Docker in the homelab
-- **Delivery** · Exploring CI/CD and infrastructure automation for repeatable deployments
-
-## GitHub activity
-
-<img src="https://github-readme-stats.vercel.app/api?username=1Sente&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;disable_animations=true&amp;text_bold=false&amp;bg_color=100c17&amp;title_color=d7b9ff&amp;text_color=e9e2f2&amp;icon_color=c096ff" alt="GitHub statistics for 1Sente" />
-
-[View contribution activity](https://github.com/1Sente#js-contribution-activity-description)
-
----
-
-**Portfolio in preparation** · Selected projects will be published after review.
+[Repositories](https://github.com/1Sente?tab=repositories) · [Contribution activity](https://github.com/1Sente#js-contribution-activity-description)
