@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-**Open to remote work** · [Telegram](https://t.me/Sente0)
+**Open to remote work** · [Personal blog](https://1sente.176-117-68-56.sslip.io/) · [Telegram @sente0](https://t.me/sente0)
 
 [Tech stack](#user-content-tech-stack) · [Homelab](#user-content-homelab) · [GitHub activity](#user-content-github-activity)
 
