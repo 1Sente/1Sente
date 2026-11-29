@@ -7,9 +7,11 @@
   </picture>
 </p>
 
-[**Engineering journal**](https://1sente.176-117-68-56.sslip.io/) · [**Telegram channel @sente_dev**](https://t.me/sente_dev) · [Message me @sente0](https://t.me/sente0)
+[**Engineering journal**](https://1sente.176-117-68-56.sslip.io/) · [**Telegram channel @sente_dev**](https://t.me/sente_dev) · [Message me @sente0](https://t.me/sente0) · [Journal bot](https://t.me/Sentedev_bot)
 
 I’m Sente, a junior full-stack engineer. I build interfaces with React and Next.js, write APIs with NestJS, and run applications on Linux in my homelab. **Open to remote work.**
+
+For editorial partnerships, suggest a developer tool and the problem a reader could solve with it. [Discuss a placement](https://t.me/sente0)
 
 ## From the journal
 
