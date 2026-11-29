@@ -7,7 +7,7 @@
   </picture>
 </p>
 
-[**Engineering journal**](https://1sente.176-117-68-56.sslip.io/) · [**Telegram channel @sente_dev**](https://t.me/sente_dev) · [Message me @sente0](https://t.me/sente0) · [Journal bot](https://t.me/Sentedev_bot)
+[**Engineering journal**](https://sente.freemyip.com/) · [**Telegram channel @sente_dev**](https://t.me/sente_dev) · [Message me @sente0](https://t.me/sente0) · [Journal bot](https://t.me/Sentedev_bot)
 
 I’m Sente, a junior full-stack engineer. I build interfaces with React and Next.js, write APIs with NestJS, and run applications on Linux in my homelab. **Open to remote work.**
 
@@ -17,11 +17,19 @@ For editorial partnerships, suggest a developer tool and the problem a reader co
 
 My notes are in Russian. These three follow a request through different parts of the stack.
 
-- [**Как VPN выбирает маршрут пакета**](https://1sente.176-117-68-56.sslip.io/posts/vpn-routes.html) · Switch the destination and follow the packet through the network.
-- [**Next.js: где провести границу между сервером и браузером**](https://1sente.176-117-68-56.sslip.io/posts/next-component-boundary.html) · Split a note page into server-rendered content and a client-side control.
-- [**NestJS: зачем контроллеру отдельный сервис**](https://1sente.176-117-68-56.sslip.io/posts/nestjs-providers.html) · Follow the route from an HTTP controller into the publication rule.
+- [**Как VPN выбирает маршрут пакета**](https://sente.freemyip.com/posts/vpn-routes.html) · Switch the destination and follow the packet through the network.
+- [**Next.js: где провести границу между сервером и браузером**](https://sente.freemyip.com/posts/next-component-boundary.html) · Split a note page into server-rendered content and a client-side control.
+- [**NestJS: зачем контроллеру отдельный сервис**](https://sente.freemyip.com/posts/nestjs-providers.html) · Follow the route from an HTTP controller into the publication rule.
 
-[Browse all notes](https://1sente.176-117-68-56.sslip.io/#notes)
+[Browse all notes](https://sente.freemyip.com/#notes)
+
+### Applied AI series
+
+1. [Finding evidence for a RAG answer](https://sente.freemyip.com/posts/rag-notes.html)
+2. [Teaching an agent to read a catalog and stop](https://sente.freemyip.com/posts/agent-tools.html)
+3. [Evaluating sources, answers and tool traces](https://sente.freemyip.com/posts/agent-evals.html)
+
+[Run the three Python examples](./examples/ai-journal/README.md)
 
 ## Tech stack
 
